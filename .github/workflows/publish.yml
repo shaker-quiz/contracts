@@ -1,10 +1,6 @@
 name: Publish @shakerquiz/contracts
 
 on:
-  pull_request:
-    types: [ closed ]
-    branches:
-      - main
   workflow_dispatch:
     inputs:
       utilities:
@@ -58,9 +54,7 @@ jobs:
             --body "Automated dependency bump via workflow_dispatch."
   publish:
     needs: update
-    if: |
-      github.event.pull_request.merged == true ||
-      github.event_name == 'workflow_dispatch' && inputs.pr == false
+    if: github.event_name == 'workflow_dispatch' && inputs.pr == false
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6

@@ -124,8 +124,6 @@ import POST_games_venue_search_Organizer from './contracts/POST/games/venue/sear
 import POST_games_venue_search_Unknown from './contracts/POST/games/venue/search/Unknown.json' with { type: 'json' }
 import POST_games_summary_search_Admin from './contracts/POST/games/summary/search/Admin.json' with { type: 'json' }
 import POST_games_summary_search_Organizer from './contracts/POST/games/summary/search/Organizer.json' with { type: 'json' }
-import POST_venue_Admin from './contracts/POST/venue/Admin.json' with { type: 'json' }
-import POST_venue_Organizer from './contracts/POST/venue/Organizer.json' with { type: 'json' }
 import PATCH_registrations_status_Admin from './contracts/PATCH/registrations/status/Admin.json' with { type: 'json' }
 import PATCH_registrations_status_Service from './contracts/PATCH/registrations/status/Service.json' with { type: 'json' }
 import PATCH_registrations_status_Organizer from './contracts/PATCH/registrations/status/Organizer.json' with { type: 'json' }
@@ -302,8 +300,6 @@ export const Contracts = Object.freeze(
     'POST/games/venue/search/Unknown',
     'POST/games/summary/search/Admin',
     'POST/games/summary/search/Organizer',
-    'POST/venue/Admin',
-    'POST/venue/Organizer',
     'PATCH/registrations/status/Admin',
     'PATCH/registrations/status/Service',
     'PATCH/registrations/status/Organizer',
@@ -482,8 +478,6 @@ export const Schemas = Object.freeze(
     POST_games_venue_search_Unknown,
     POST_games_summary_search_Admin,
     POST_games_summary_search_Organizer,
-    POST_venue_Admin,
-    POST_venue_Organizer,
     PATCH_registrations_status_Admin,
     PATCH_registrations_status_Service,
     PATCH_registrations_status_Organizer,
@@ -662,8 +656,6 @@ export const ContractSchema = Object.freeze(
     'POST/games/venue/search/Unknown': POST_games_venue_search_Unknown,
     'POST/games/summary/search/Admin': POST_games_summary_search_Admin,
     'POST/games/summary/search/Organizer': POST_games_summary_search_Organizer,
-    'POST/venue/Admin': POST_venue_Admin,
-    'POST/venue/Organizer': POST_venue_Organizer,
     'PATCH/registrations/status/Admin': PATCH_registrations_status_Admin,
     'PATCH/registrations/status/Service': PATCH_registrations_status_Service,
     'PATCH/registrations/status/Organizer': PATCH_registrations_status_Organizer,
